@@ -38,6 +38,18 @@ export default defineCollections([
   }),
   defineCollection({
     type: 'doc',
+    dir: 'linux',
+    linkPrefix: '/linux',
+    title: 'Linux',
+    sidebar: [
+      '',
+      'filesystem',
+      'commands',
+      'files',
+    ],
+  }),
+  defineCollection({
+    type: 'doc',
     dir: 'vscode',
     linkPrefix: '/vscode',
     title: 'VS Code',
