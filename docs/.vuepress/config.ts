@@ -72,9 +72,9 @@ export default defineUserConfig({
       demo: true, // 启用 demo 容器  ::: demo
       repl: {
         // 启用 代码演示容器
-        go: true, // ::: go-repl
-        rust: true, // ::: rust-repl
-        kotlin: true, // ::: kotlin-repl
+        go: false, // ::: go-repl
+        rust: false, // ::: rust-repl
+        kotlin: false, // ::: kotlin-repl
         python: true, // ::: python-repl
       },
       math: {

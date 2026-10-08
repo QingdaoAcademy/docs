@@ -8,64 +8,57 @@ config:
       name: 信息技术
       text: 入门文档
       image: /logo-large.png
-  -
-    type: features
+  - type: features
     features:
-      -
-        title: 名词解释
+      - title: 名词解释
         icon: streamline-color:dictionary-language-book
         details: 一些常见术语的解释
         link: /dictionary/
-      -
-        title: 命令行工具（CLI）
+      - title: Python
+        icon: material-icon-theme:python
+        details: 编程入门首选语言
+        link: /python/
+      - title: 命令行工具（CLI）
         icon: icon-park:terminal
         details: 学习计算机科学的必备技能
         link: /cli/
-      -
-        title: Linux
+      - title: Linux
         icon: devicon:linux
         details: 从文件系统到运行自己的命令
         link: /linux/
-      -
-        title: Git & GitHub
+      - title: Git & GitHub
         icon: skill-icons:git
         details: 版本控制系统入门
         link: /git/
-      -
-        title: VS Code
+      - title: VS Code
         icon: devicon:vscode
         details: 现代、流行的代码编辑器
         link: /vscode/
-      -
-        title: 环境配置
+      - title: 环境配置
         icon: file-icons:dotenv
         details: 配置开发环境的指南
         link: /env-configuration/
-      -
-        title: AI 和 Agent
+      - title: AI 和 Agent
         icon: thesvg:codex-openai
         details: 大模型和 Agent
         link: /ai/
-      -
-        title: Python
-        icon: material-icon-theme:python
-        details: 编程入门首选语言
-        link: https://python.yxzl.dev/
-        linkText: 前往 Python 入门文档
-      -
-        title: 北理工大学课程笔记
+      - title: 北理工大学课程笔记
         icon: 📒
         details: 完善的线性代数笔记（？）
         link: https://modenc.top/course/tbogh5v1/
         linkText: 前往 Modenc
-      -
-        title: Linear Algebra
+      - title: Linear Algebra
         icon: ph:matrix-logo
         details: Lecture notes for Linear Algebra of NYU Shanghai
         link: https://yxzl.dev/en/linear_algebra/
         linkText: 前往 异想之旅のBlog
-  -
-    type: custom
+      - title: QA 校友项目
+        icon: emojione:school
+        details: 你正在查看的是青岛中学校友项目的真子集
+        link: https://github.com/QingdaoAcademy
+        linkText: 前往 GitHub
+  - type: custom
+title: Home
 ---
 
 ---
@@ -85,3 +78,7 @@ config:
 - [Honahec](https://honahec.cc/)
 - [异想之旅](https://yxzl.dev/)
 - [modenicheng](https://modenc.top/)
+
+## 联系我们
+
+[docs@yxzl.dev](mailto:docs@yxzl.dev)
