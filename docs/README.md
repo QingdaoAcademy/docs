@@ -22,10 +22,6 @@ config:
         icon: icon-park:terminal
         details: 学习计算机科学的必备技能
         link: /cli/
-      - title: Linux
-        icon: devicon:linux
-        details: 从文件系统到运行自己的命令
-        link: /linux/
       - title: Git & GitHub
         icon: skill-icons:git
         details: 版本控制系统入门
