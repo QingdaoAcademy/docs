@@ -1,1 +1,0 @@
-export{r as createArchitectureServices}from"./chunk-ZUNWM646-Cq86RH5D.js";
