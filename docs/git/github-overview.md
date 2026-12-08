@@ -66,47 +66,40 @@ mkdir -p ~/.ssh && echo -e "Host github.com\n    Hostname ssh.github.com\n    Po
 
 ### 生成 SSH Key
 
+::: warning Ed25519 的潜在风险
+近期的密码分析进展可能削弱 Ed25519 的安全性，OpenSSH 官方已将 `ssh-keygen` 的默认密钥类型改为 ECDSA P-384。
+:::
+
+请将命令中的提示文本替换为你自己的邮箱。提示保存路径时，直接回车使用默认位置。若提示覆盖已有密钥，请输入 `n` 取消。接下来可以为私钥设置口令。
+
 ::: tabs
 @tab Windows
 
 按下快捷键 `Win + R`，在打开的“运行”窗口中输入 cmd 并点击确定，打开命令行窗口。
 
-在命令行中执行如下命令：请==将提示文本替换为你自己的邮箱==；按下回车后会有若干次提示输入，请==不要输入任何内容==，==不断回车跳过相关输入==。
-
-```bash
-ssh-keygen -t ed25519 -C "在此输入你的邮箱"
+```bat
+ssh-keygen -t ecdsa -b 384 -C "在此输入你的邮箱"
 ```
 
-当一个以 ```+----[SHA256]----+``` 结尾的提示出现时，说明 SSH Key 已经生成成功。接下来执行如下命令：
+密钥生成后，执行以下命令查看公钥：
 
-```bash
-cd .ssh
-type id_ed25519.pub
+```bat
+type "%USERPROFILE%\.ssh\id_ecdsa.pub"
 ```
-
-理想情况下，你将得到如下图所示的结果：
-
-![](../images/h0r3hpd9/image-1.png)
 
 @tab MacOS
 
 在启动台或 SpotLight（通过 `Command + 空格` 打开）搜索 Terminal 并打开。
 
-在命令行中执行如下命令：请==将提示文本替换为你自己的邮箱==；按下回车后会有若干次提示输入，请==不要输入任何内容==，==不断回车跳过相关输入==。
-
 ```bash
-ssh-keygen -t ed25519 -C "在此输入你的邮箱"
+ssh-keygen -t ecdsa -b 384 -C "在此输入你的邮箱"
 ```
 
-当一个以 ```+----[SHA256]----+``` 结尾的提示出现时，说明 SSH Key 已经生成成功。接下来执行如下命令：
+密钥生成后，执行以下命令查看公钥：
 
 ```bash
-cat ~/.ssh/id_ed25519.pub
+cat ~/.ssh/id_ecdsa.pub
 ```
-
-理想情况下，你将得到如下图所示的结果：
-
-![](../images/h0r3hpd9/image-2.png)
 
 @tab Linux
 
@@ -116,7 +109,7 @@ cat ~/.ssh/id_ed25519.pub
 
 :::
 
-==最后一行的内容就是你的公钥信息。==
+==以 `ecdsa-sha2-nistp384` 开头的整行内容就是你的公钥。==
 
 ### 将公钥上传到 GitHub
 
