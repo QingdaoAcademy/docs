@@ -77,4 +77,4 @@ title: Home
 
 ## 联系我们
 
-[docs@yxzl.dev](mailto:docs@yxzl.dev)
+[docs@qaguatian.com](mailto:docs@qaguatian.com)
