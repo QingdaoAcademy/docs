@@ -43,6 +43,17 @@ export default defineUserConfig({
     },
     contributors: {
       mode: 'block',
+      // 插件不会校验 GitHub 账号，未在此映射的贡献者会直接把 git 提交名当作用户名
+      info: [
+        { username: 'yxzlwz', email: 'yxzlwz@gmail.com' },
+        { username: 'Honahec', email: 'honahec@gmail.com' },
+        { username: 'modenicheng', email: 'cheng20070225@outlook.com' },
+        {
+          username: 'freezer-33',
+          alias: ['Chloe Li'],
+          email: 'chloefreezer0126@gmail.com',
+        },
+      ],
     },
     changelog: true,
 
