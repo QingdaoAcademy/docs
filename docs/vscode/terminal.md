@@ -6,7 +6,7 @@ permalink: /vscode/34n3lfdz/
 
 在阅读这部分内容以前，==请务必确保你已经阅读并熟练掌握了[命令行教程](/cli/)中的基础内容==。
 
-在 VS Code 中，你可以使用内置的终端（Terminal）来访问命令行工具，如 Windows 的 cmd、PowerShell，或 MacOS 和 Linux 的 bash、zsh 等。
+在 VS Code 中，你可以使用内置的终端（Terminal）来访问命令行工具，如 Windows 的 cmd、PowerShell，或 macOS 和 Linux 的 bash、zsh 等。
 
 ## 打开终端
 

@@ -19,11 +19,11 @@ permalink: /git/iz82rpx8/
 请你一路点击 Next 即可。
 
 
-## MacOS
+## macOS
 
 ### 检验或使用 Xcode 安装
 
-一般来讲， MacOS 自带了 Git，你可以在终端（即[命令行](/cli/)）中执行
+一般来讲， macOS 自带了 Git，你可以在终端（即[命令行](/cli/)）中执行
 
 ```bash
 git --version
@@ -98,11 +98,9 @@ git --version
 
 ## 用户信息配置
 
-Git 需要你配置用户名和邮箱，以便在提交时记录作者信息。你可以使用以下命令进行配置。
+Git 需要你配置用户名和邮箱，以便在提交时记录作者信息。你在[终端](/cli/)中可以使用以下命令进行配置。
 
-==请逐行运行以便修改内容。==
-
-用户名建议纯英文、与 GitHub 用户名一致；邮箱建议使用你注册 GitHub 时使用的邮箱。你可以先 [注册 GitHub 账号](/h0r3hpd9/#注册-github-账号) 再回来进行配置。
+用户名强烈建议纯英文、与 GitHub 用户名一致；邮箱建议使用你注册 GitHub 时使用的邮箱。你可以先 [注册 GitHub 账号](/h0r3hpd9/#注册-github-账号) 再回来进行配置。
 
 ```bash
 git config --global user.name "在此输入用户名"

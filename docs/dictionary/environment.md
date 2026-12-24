@@ -16,6 +16,6 @@ permalink: /dictionary/lbigvoxp/
 
 包管理器可以分成两类：
 
-1. 系统级包管理器：用于管理操作系统层面的软件包，例如 MacOS 的 Homebrew、Debian 系 Linux 的 apt 等。这些包管理器通常用于安装软件，你可以使用他们来安装 Python、Git 等。
+1. 系统级包管理器：用于管理操作系统层面的软件包，例如 macOS 的 Homebrew、Debian 系 Linux 的 apt 等。这些包管理器通常用于安装软件，你可以使用他们来安装 Python、Git 等。
 
 2. 语言级包管理器：用于管理特定编程语言的库和模块，例如 Python 的 pip、JavaScript 的 npm 等。这些包管理器通常用于安装和管理编程语言的第三方库。

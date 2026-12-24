@@ -26,9 +26,9 @@ Windows 系统中主要有两种命令行工具：`cmd` 和 `PowerShell`。我�
 
 ![](../images/k768bldi/image-3.png)
 
-@tab MacOS
+@tab macOS
 
-在 MacOS 系统中，命令行工具被称为 Terminal（终端）。你可以通过启动台（Launchpad）或 Spotlight（按下 `Command + 空格` 键）搜索 Terminal 并打开它。
+在 macOS 系统中，命令行工具被称为 Terminal（终端）。你可以通过启动台（Launchpad）或 Spotlight（按下 `Command + 空格` 键）搜索 Terminal 并打开它。
 
 ![](../images/k768bldi/image-4.png)
 

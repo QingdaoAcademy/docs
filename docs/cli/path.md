@@ -22,9 +22,9 @@ permalink: /cli/1wlv9oip/
 在某些情况下，我们也会在 Windows 系统中使用正斜杠 `/` 作为分隔符。
 :::
 
-@tab MacOS 和 Linux
+@tab macOS 和 Linux
 
-在 MacOS 和 Linux 系统中，目录路径以根目录 `/` 开头，使用正斜杠 `/` 作为分隔符。
+在 macOS 和 Linux 系统中，目录路径以根目录 `/` 开头，使用正斜杠 `/` 作为分隔符。
 
 例如：
 
@@ -45,7 +45,7 @@ permalink: /cli/1wlv9oip/
 
 ![](../images/1761131607842.png)
 
-@tab MacOS
+@tab macOS
 
 选中任意文件或文件夹，右键点击并选择“显示简介”（Get Info）或按下 `Command + I` 快捷键。
 
@@ -63,26 +63,26 @@ permalink: /cli/1wlv9oip/
 
 所有的命令行操作都是在特定目录中进行的。
 
-下图展示了在 Windows、 MacOS 和 Debian 系统的命令行界面中如何查看当前目录位置：
+下图展示了在 Windows、 macOS 和 Debian 系统的命令行界面中如何查看当前目录位置：
 
 ![](../images/1761130199209.png)
 
-某些情况下，MacOS 不会显示完整路径，而是只显示当前所在的文件夹的名字。此时你可以使用 `pwd`（print working directory）命令来查看完整路径：
+某些情况下，macOS 不会显示完整路径，而是只显示当前所在的文件夹的名字。此时你可以使用 `pwd`（print working directory）命令来查看完整路径：
 
 ![](../images/1761133151487.png)
 
 默认情况下，命令行会在==当前用户的主目录==下打开：
 
 - Windows 中，主目录通常是 `C:\Users\你的用户名`
-- MacOS 中，主目录通常是 `/Users/你的用户名`
+- macOS 中，主目录通常是 `/Users/你的用户名`
 - Linux 中，主目录通常是 `/home/你的用户名`
 
 如果你不知道你的用户名，可以通过命令行输入以下命令来查看：
 
 - Windows: `echo %USERNAME%`
-- MacOS 和 Linux: `whoami`
+- macOS 和 Linux: `whoami`
 
-特别地，MacOS 和 Linux 系统中，`~` 符号是当前用户的主目录的缩写。例如，如果你的用户名是 `yxzlwz`，那么 `~` 在 MacOS 中代表 `/Users/yxzlwz`。
+特别地，macOS 和 Linux 系统中，`~` 符号是当前用户的主目录的缩写。例如，如果你的用户名是 `yxzlwz`，那么 `~` 在 macOS 中代表 `/Users/yxzlwz`。
 
 ## cd 命令
 
@@ -106,7 +106,7 @@ permalink: /cli/1wlv9oip/
 
 ## 相对目录
 
-此处以 MacOS 系统为例，假设我们拥有下面这样的文件结构：
+此处以 macOS 系统为例，假设我们拥有下面这样的文件结构：
 
 ::: file-tree
 - Users

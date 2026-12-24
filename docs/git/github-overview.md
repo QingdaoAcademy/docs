@@ -32,7 +32,7 @@ echo     User git
 ) > "%USERPROFILE%\.ssh\config"
 ```
 
-@tab MacOS
+@tab macOS
 
 在启动台或 SpotLight（通过 `command + 空格` 打开）搜索 Terminal 并打开。
 
@@ -87,7 +87,7 @@ ssh-keygen -t ecdsa -b 384 -C "在此输入你的邮箱"
 type "%USERPROFILE%\.ssh\id_ecdsa.pub"
 ```
 
-@tab MacOS
+@tab macOS
 
 在启动台或 SpotLight（通过 `Command + 空格` 打开）搜索 Terminal 并打开。
 
